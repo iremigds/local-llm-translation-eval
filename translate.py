@@ -13,6 +13,8 @@ import pandas as pd
 MODEL = "llama3.2:3b"
 SEED = 42
 NUM_CTX = 2048
+NUM_PREDICT = 256   # max çıktı token sayısı: tekrar döngüsüne giren çıktıları keser
+                    # (normal çevirilerin en uzunu ~113 token, yani sınır normal çıktıları etkilemez)
 
 SYSTEM_PROMPT = (
     "You are a professional English-to-Turkish translator. "
@@ -49,7 +51,8 @@ def translate(src: str, temperature: float, model: str = MODEL, seed: int = SEED
     resp = ollama.chat(
         model=model,
         messages=build_messages(src),
-        options={"temperature": temperature, "seed": seed, "num_ctx": NUM_CTX},
+        options={"temperature": temperature, "seed": seed,
+                 "num_ctx": NUM_CTX, "num_predict": NUM_PREDICT},
     )
     elapsed = time.perf_counter() - t0
     raw = resp.message.content

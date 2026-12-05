@@ -1,0 +1,37 @@
+{
+  "runs": [
+    [
+      "llama3.2:3b",
+      0.1,
+      42
+    ],
+    [
+      "llama3.2:3b",
+      0.7,
+      42
+    ],
+    [
+      "llama3.2:3b",
+      1.2,
+      42
+    ],
+    [
+      "llama3.2:3b",
+      1.2,
+      43
+    ],
+    [
+      "llama3.2:3b",
+      1.2,
+      44
+    ],
+    [
+      "llama3.2:1b",
+      0.1,
+      42
+    ]
+  ],
+  "num_ctx": 2048,
+  "system_prompt": "You are a professional English-to-Turkish translator. Translate the user's English sentence into natural, fluent Turkish. Output ONLY the Turkish translation. Do not add explanations, notes, quotation marks, or the original text.",
+  "n_sentences": 100
+}

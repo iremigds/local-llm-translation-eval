@@ -15,6 +15,7 @@ English → Turkish machine translation with a local LLM (Ollama), evaluated wit
 | nltk | 3.10.4 |
 | Seed | 42 |
 | Context length (`num_ctx`) | 2048 |
+| Max output tokens (`num_predict`) | 256 |
 | Temperatures | 0.1, 0.7, 1.2 |
 | Hardware | MacBook Air M2, 8 GB RAM |
 

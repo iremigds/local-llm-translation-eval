@@ -1,0 +1,11 @@
+T=1.2, seed 42 vs 43 aynı çeviri : 0/100
+T=1.2, üç seed de aynı           : 0/100
+T=0.1 vs T=0.7 (seed 42) aynı    : 3/100
+
+Aynı model+T+seed ile iki ayrı çalıştırma (256 token'a takılanlar hariç):
+  3b_T0.1_s42  : 99/99 aynı
+  3b_T0.7_s42  : 99/100 aynı
+  3b_T1.2_s42  : 100/100 aynı
+  3b_T1.2_s43  : 100/100 aynı
+  3b_T1.2_s44  : 99/99 aynı
+  1b_T0.1_s42  : 98/98 aynı
