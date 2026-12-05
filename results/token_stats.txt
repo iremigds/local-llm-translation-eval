@@ -1,0 +1,14 @@
+Model tokenizer: llama3.2:3b (n=100 cümle çifti, WMT18 test100)
+
+                        English (src)  Turkish (ref)
+Ort. kelime                      18.3           14.1
+Ort. karakter                   107.8          106.3
+Ort. token                       24.4           31.6
+Token / kelime                   1.34           2.25
+Karakter / token                 4.41           3.37
+
+TR / EN token oranı (aynı anlam): 1.29x
+TR token sayısı EN'den fazla olan cümle: 91/100
+
+Üretim hızı (3b, T=0.1, döngüsüz cümleler): 34.2 token/sn
+Ort. TR çıktı token sayısı: 33.1 -> ~0.97 sn/cümle
